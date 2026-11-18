@@ -9,6 +9,9 @@ var JUL_SCHEDULE = {
   start: '2026-11-21',
   end: '2026-12-24',
 
+  // Korvgrillning: från och med detta datum, sedan varje lördag/söndag
+  grillStart: '2026-11-29',
+
   // Vanliga öppettider per veckodag (0 = måndag)
   weekdayHours: ['16.00–19.00', '16.00–19.00', '16.00–19.00', '16.00–19.00', '11.00–19.00', '11.00–17.00', '11.00–17.00'],
 
@@ -77,7 +80,7 @@ function julDayInfo(ymd) {
     hours: 'hours' in o ? o.hours : s.weekdayHours[wd],
     special: !!o.special,
     last: !!o.last,
-    weekend: wd >= 5,
+    weekend: wd >= 5 && ymd >= s.grillStart,
     heading: o.heading || '',
     text: o.text || 'Vårt område är öppet – kom och titta, känn och kläm på din julgran!',
     events: s.events[ymd] || []

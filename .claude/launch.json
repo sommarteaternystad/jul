@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "jul-static",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "5566"],
+      "runtimeExecutable": "ruby",
+      "runtimeArgs": ["-run", "-e", "httpd", ".", "-p", "5566"],
       "port": 5566
     }
   ]
