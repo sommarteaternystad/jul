@@ -66,6 +66,59 @@ img { display: block; max-width: 100%; }
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 
+/* Tillfällig banner för extra öppettider */
+.announce-banner {
+  background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+  color: #fff;
+}
+
+.announce-banner[hidden] { display: none; }
+
+.announce-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 40px 12px 16px;
+  position: relative;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.announce-banner-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  color: var(--gold-light);
+}
+
+.announce-banner-close {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.16);
+  color: #fff;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.announce-banner-close:hover { background: rgba(255,255,255,0.28); }
+
+@media (max-width: 600px) {
+  .announce-banner-inner { font-size: 12.5px; padding: 10px 36px 10px 12px; }
+}
+
 .header-inner {
   display: flex;
   align-items: center;

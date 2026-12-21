@@ -1,9 +1,31 @@
 document.addEventListener('DOMContentLoaded', function () {
   renderHeaderStatus();
+  renderAnnounceBanner();
   renderTodayBox();
   setupNav();
   setupCalendar();
 });
+
+/* ── Tillfällig banner (extra öppettider) ────── */
+
+function renderAnnounceBanner() {
+  var el = document.getElementById('announce-banner');
+  var textEl = document.getElementById('announce-banner-text');
+  var closeBtn = document.getElementById('announce-banner-close');
+  if (!el || !textEl || typeof JUL_SCHEDULE === 'undefined' || !JUL_SCHEDULE.banner) return;
+
+  var banner = JUL_SCHEDULE.banner;
+  if (typeof julTodayYMD === 'function' && julTodayYMD() > banner.until) return;
+
+  textEl.textContent = banner.text;
+  el.hidden = false;
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', function () {
+      el.hidden = true;
+    });
+  }
+}
 
 /* ── Navigation (mobilmeny) ─────────────────── */
 

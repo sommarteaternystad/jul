@@ -17,6 +17,7 @@ var JUL_SCHEDULE = {
 
   // Avvikelser från veckodag
   overrides: {
+    '2026-12-21': { hours: '11.00–19.00', special: true },
     '2026-12-22': { hours: '11.00–19.00', special: true },
     '2026-12-23': { hours: '10.00–12.00', special: true },
     '2026-12-24': {
@@ -25,6 +26,12 @@ var JUL_SCHEDULE = {
       heading: 'Julgransförsäljning – sista chansen',
       text: 'Området är stängt, men du kan köpa de granar som finns kvar obemannat.'
     }
+  },
+
+  // Tillfällig banner för extra öppettider (visas t.o.m. detta datum)
+  banner: {
+    until: '2026-12-23',
+    text: 'Extra öppet: måndag 21/12 & tisdag 22/12 kl 11.00–19.00. Onsdag 23/12 kl 10.00–12.00.'
   },
 
   // Händelser (affischen 2026)
