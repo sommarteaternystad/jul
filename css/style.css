@@ -62,7 +62,9 @@ img { display: block; max-width: 100%; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--hero-overlay), var(--hero-img) center 35% / cover no-repeat;
+  background:
+    linear-gradient(160deg, rgba(8,27,17,0.72) 0%, rgba(18,52,32,0.62) 55%, rgba(94,15,30,0.60) 130%),
+    url('../images/foto/gallery-4.jpg') center 50% / cover no-repeat;
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 
