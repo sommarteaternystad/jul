@@ -55,7 +55,7 @@ function renderHeaderStatus() {
   if (st.state === 'before') {
     el.textContent = 'Öppnar 21 november';
   } else if (st.state === 'after') {
-    el.textContent = 'Säsongen är slut';
+    el.textContent = 'Stängt för i år';
   } else if (!st.day.hours) {
     el.textContent = 'Obemannat idag';
   } else {
@@ -87,8 +87,8 @@ function renderTodayBox() {
 
   if (st.state === 'after') {
     label.textContent = 'Julgransförsäljningen';
-    hours.textContent = 'Säsongen är slut';
-    text.textContent = 'Tack för i år! Vi ses nästa jul.';
+    hours.textContent = 'Stängt för i år';
+    text.textContent = 'Tack för i år – vi ses nästa år!';
     return;
   }
 
